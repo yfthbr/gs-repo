@@ -8,13 +8,14 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
-          repository: Project-GagSpeak/client
+          repository: yfthbr/gs
           path: gs
           submodules: "recursive"
           fetch-tags: "true"
-      - uses: actions/checkout@v6
+          ref: "wip"
+      - uses: actions/checkout@v7
         name: Checkout Dalamud custom repository
         with:
           path: repo
